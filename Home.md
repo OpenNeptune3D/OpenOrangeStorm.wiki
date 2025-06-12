@@ -316,4 +316,3 @@ Configure it via Fluidd or Mainsail
 ## How to revert back to Original Elegoo eMMC image:
 
 Visit [this page](https://github.com/OpenNeptune3D/OpenOrangeStorm/wiki/Reverting-back-to-Original-Elegoo-Firmware-&-Software)
----
