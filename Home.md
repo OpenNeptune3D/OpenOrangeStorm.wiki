@@ -283,7 +283,7 @@ Configure it via Fluidd or Mainsail
 - Download & install the latest Official Release [**OrcaSlicer**](https://github.com/SoftFever/OrcaSlicer/releases/latest)  
 - Configure your `Printer Model` in Orca with `0.4mm nozzle` and `PLA` default presets  
 - `Check` / Confirm Bambu Network Engine install  
-- Download the latest [**OrcaSlicer Profiles**](https://github.com/OpenNeptune3D/OpenOrangeStorm/main/orca-profiles) (ensure you click the icon for `raw` file download) 
+- Download the latest [**OrcaSlicer Profiles**](https://github.com/OpenNeptune3D/OpenOrangeStorm/main/orca-profiles/giga) (ensure you click the icon for `raw` file download) 
 - In OrcaSlicer click [`File` > `Import` > `Import Configs`...]  
 - Within each of the three dropdown menus on the left for `Printer`, `Filament` & `Process` select the relevant `OpenNept4une` **User preset** (note not to select PETG unless required)
 - Click the `WiFi symbol` to the right of the `Printer` preset dropdown, and enter your printer's IP to enable network .gcode upload.
