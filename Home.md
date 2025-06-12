@@ -7,7 +7,8 @@ Before attempting to Upgrade to OpenOrangeStrom, get sure you don't need the pri
 
 <ins>For now, neither Wifi nor the Elegoo screen is working with OpenOrangeStorm!</ins>
 
-If you need help, hop over to [Discord](https://discord.com/invite/X6kwchT6WM) and enable the giga-development channel. Before you go there and ask questions, try to solve the issue yourself. That is the best way to learn.
+If you need help, hop over to [Discord](https://discord.com/invite/X6kwchT6WM) and enable the giga-development channel. Before you go there and ask questions, try to solve the issue yourself. That is the best way to learn.  
+It might be a good idea to get your terminology right, which for we suggest to visit the [Terminology](https://github.com/OpenNeptune3D/OpenOrangeStorm/wiki/Terminology) page first. Not only will this help you understand better what you're doing and follow the instructions accurately, but it also helps you when asking for help.
 
 ---
 
@@ -22,6 +23,8 @@ If you need help, hop over to [Discord](https://discord.com/invite/X6kwchT6WM) a
 - [Printer Calibration & Levelling](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-&-OrcaSlicer)
 - [Safely Powering Off your Printer](#safely-powering-off-your-printer)
 - [Keeping your Printer Updated](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Keeping-your-Printer-Updated)
+- [How to revert back to Original Elegoo eMMC image](#how-to-revert-back-to-original-elegoo-emmc-image)
+
 ---
 
 ## Prerequisites
@@ -179,8 +182,8 @@ ip -details -statistics link show can0
 - Follow the steps in the terminal
 - If successful, you need to restart the machine (top right `...`>`Host`>`Shutdown` > wait 20 seconds > power off > wait 20 seconds  > power on) and then you can do the first 3 steps for the RP2040
 
-**only for the STM32! For the RP2040 visit [this page](https://github.com/OpenNeptune3D/OpenOrangeStorm/discussions/6) **
-- If the automatic update fails, the firmware fill be put in the configuration folder
+**only for the STM32! For the RP2040 visit [this page](https://github.com/OpenNeptune3D/OpenOrangeStorm/wiki/Updating-the-MCU-and-the-Printhead-manually) **
+- If the automatic update fails, the firmware file be put in the configuration folder
 - Visit: `http://your_printer_ip/#/configure`
 - Click the `Firmware` folder in the `Configuration Files` column (left)
 - Right-click and Download `ZNP-Giga.bin`
@@ -208,6 +211,9 @@ Detected UUID: 06727e55c686, Application: Klipper
 Detected UUID: 4c61f6fc8b08, Application: Klipper
 Query Complete
 ```
+
+**If nothing works**
+If the update of the MCUs fails, you will need to update them manually. [This page](https://github.com/OpenNeptune3D/OpenOrangeStorm/wiki/Updating-the-MCU-and-the-Printhead-manually) will guide you through it.
 
 ---
 
@@ -305,4 +311,9 @@ Configure it via Fluidd or Mainsail
 ## Keeping your Printer Updated
 [**Here**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Keeping-your-Printer-Updated)
 
+---
+
+## How to revert back to Original Elegoo eMMC image:
+
+Visit [this page](https://github.com/OpenNeptune3D/OpenOrangeStorm/wiki/Reverting-back-to-Original-Elegoo-Firmware-&-Software)
 ---
