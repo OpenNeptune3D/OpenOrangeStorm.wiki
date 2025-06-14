@@ -180,8 +180,12 @@ ip -details -statistics link show can0
 - Select Menu Option `4) Update MCU & Virtual MCU Firmware` to update MCUs 
 - Select Option 1 `STM32` 
 - Follow the steps in the terminal
-- If successful, you need to restart the machine (top right `...`>`Host`>`Shutdown` > wait 20 seconds > power off > wait 20 seconds  > power on) and then you can do the first 3 steps for the RP2040
+- If successful, you need to restart the machine (top right `...`>`Host`>`Shutdown` > wait 20 seconds > power off > wait 20 seconds  > power on) and then you can do the first 3 steps for the RP2040  
 
+If it doesn't work, you have two options:
+- Go on with the guide as there are other ways to flash the firmware
+- Go to the Discord server and ping Gallo in the #giga-development channel. He wrote the script for the automatic update, but had limited possibilities to try it on a board which was freshly upgraded to OpenOrangeStorm and would need to do some tests. He's on CET (Central European Time), so he might not be available immediately. If you have time to wait, it would be highly appriciated.  
+  
 **only for the STM32! For the RP2040 visit [this page](https://github.com/OpenNeptune3D/OpenOrangeStorm/wiki/Updating-the-MCU-and-the-Printhead-manually) **
 - If the automatic update fails, the firmware file be put in the configuration folder
 - Visit: `http://your_printer_ip/#/configure`
