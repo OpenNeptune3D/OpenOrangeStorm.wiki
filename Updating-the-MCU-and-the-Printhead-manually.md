@@ -134,6 +134,8 @@ cd ~/katapult
 make clean
 make menuconfig
 ```
+<img width="880" height="636" alt="image" src="https://github.com/user-attachments/assets/ec4e2dab-c695-4ef0-b770-15b0bf8eb937" />
+
 
 Choose the `RP2040` chip
 Change the `Communication interface` to `CAN`
@@ -154,6 +156,7 @@ cd ~/klipper
 make clean
 make menuconfig
 ```
+<img width="768" height="635" alt="image" src="https://github.com/user-attachments/assets/9b271e93-3e35-4d93-8b86-c6621640cd13" />
 
 Enter the same settings as for the bootloader.
 Press `Q` to exit and `Y` so save the configuration.
